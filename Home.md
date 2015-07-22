@@ -45,6 +45,7 @@ This board has got three components which would be part of calibration to
 
 + Adjust the sensitivity as per distance of circular plate from sensor
 + Place appropriately to capture direction accurately
+
 Three components are:
 
 + Amplifier – pick up signal detected because of reflection of IR light
